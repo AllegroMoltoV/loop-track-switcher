@@ -4,7 +4,7 @@ OBS Studio 向けの、複数の音声トラックを同期してループ再生
 
 An audio source plugin for OBS Studio that plays up to four audio tracks in sync as a loop and lets you add or remove tracks from a dock. It is meant for interactive music: adding or removing instruments of your background music to fit what happens on stream.
 
-[配信プラグイン倉庫くん](https://soko-kun.allegromoltov.jp/plugins/allegromoltov/loop-track-switcher) にも掲載しています。 / Also listed on [Plugin Soko-kun](https://soko-kun.allegromoltov.jp/plugins/allegromoltov/loop-track-switcher?lang=en).
+[配信プラグイン倉庫くん](https://soko-kun.a11v.dev/plugins/allegromoltov/loop-track-switcher) にも掲載しています。 / Also listed on [Plugin Soko-kun](https://soko-kun.a11v.dev/plugins/allegromoltov/loop-track-switcher?lang=en).
 
 ![ループトラックスイッチャーの Dock で、トラックを切り替えながら再生する様子](docs/images/loop-track-switcher.gif)
 
