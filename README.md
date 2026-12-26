@@ -1,5 +1,7 @@
 # ループトラックスイッチャー / Loop Track Switcher
 
+[![a11v lab](https://a11v.dev/badge.svg)](https://a11v.dev/loop-track-switcher)
+
 OBS Studio 向けの、複数の音声トラックを同期してループ再生し、Dock からトラックを重ねたり外したりする音声ソースのプラグインです。配信の状況に合わせて BGM の楽器を増やしたり減らしたりする、インタラクティブミュージックのような使い方を想定しています。
 
 An audio source plugin for OBS Studio that plays up to four audio tracks in sync as a loop and lets you add or remove tracks from a dock. It is meant for interactive music: adding or removing instruments of your background music to fit what happens on stream.
@@ -227,3 +229,11 @@ AllegroMoltoV - https://www.allegromoltov.jp
 ### v1.0.0
 
 - 最初の公開版です。
+
+---
+
+<img src="https://raw.githubusercontent.com/AllegroMoltoV/a11v-dev/main/site/assets/logo-on-light.svg#gh-light-mode-only" alt="a11v lab" width="120"><img src="https://raw.githubusercontent.com/AllegroMoltoV/a11v-dev/main/site/assets/logo-on-dark.svg#gh-dark-mode-only" alt="a11v lab" width="120">
+
+by [a11v lab](https://a11v.dev/loop-track-switcher).
+
+a11v lab のロゴは、このリポジトリのライセンスの対象外です。 / The a11v lab logo is not covered by this repository's license.
